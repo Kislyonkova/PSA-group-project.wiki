@@ -5,11 +5,11 @@ Our user is a person who likes listening to music and wants to have it grouped b
 
 ## Why does the user come to the site? 
 
-An efficient approach in finding new music would be to look at the person’s musical tastes (her favorite genres) and the tastes of her friends. Our site provides recommendation system for the user based on friends’ playlists and genres selected upon registration.  
+An efficient approach in finding new music would be to look at the person’s musical tastes (her favorite genres) and the tastes of her friends. Our site provides recommendation system for the user based on friends’ playlists and genres selected upon registration. Another idea is to look for other songs by favorite artist.
 
 ## What goals does she have? 
 
-She wants to find new music and does so by checking the playlists recommended by the system and adding them to her list.
+She wants to find new music and does so by checking the playlists recommended by the system and adding them to her list. Thus, she needs to see the recommendations on the main page, they should be based on the information she provides to the application (genres and the list of friends who also use this application). In case she wants to find separate song she sould be able to search for it among the songs available in the database. When she wants to find other songs by certain artist, she should also be able to search for it in the database.
 
 ## How can the user achieve their goals on the site? 
 
