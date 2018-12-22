@@ -5,7 +5,7 @@ Our user is a person who likes listening to music and wants to have it grouped b
 
 ## Why does the user come to the site? 
 
-An efficient approach in finding new music would be to look at the person’s musical tastes (her favorite genres) and the tastes of her friends. Our site provides recommendation system for the user based on friends’ playlists and genres selected upon registration. Another idea is to look for other songs by favorite artist.
+An efficient approach in finding new music would be to look at the person’s musical tastes (her favorite genres and artists) and the tastes of her friends. Our site provides recommendation system for the user based on friends’ playlists and genres selected upon registration. Another idea is to look for other songs by favorite artist.
 
 ## What goals does she have? 
 
